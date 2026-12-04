@@ -91,3 +91,4 @@
 
   const wait = setInterval(() => { if (loaded) { clearInterval(wait); load(); } }, 400);
 })();
+<script src="casino.js"></script>
